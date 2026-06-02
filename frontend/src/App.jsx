@@ -15,8 +15,6 @@ function App() {
 
       const data = await res.json();
 
-      console.log(data);
-
       setAnswer(data.answer);
 
     } catch (error) {

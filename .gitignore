@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Backend skips
+**/v_env
+**.env
+
+__pycache__
